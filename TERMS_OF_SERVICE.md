@@ -1,6 +1,6 @@
 # Terms of Service for Minutely
 
-**Last Updated**: November 10, 2026  
+**Last Updated**: November 19, 2026  
 **Published by**: Sanoj Technologies
 
 ## 1. Acceptance of Terms
@@ -14,7 +14,7 @@ Sanoj Technologies grants you a limited, non-exclusive, non-transferable, revoca
 ## 3. Permitted Use
 
 You may:
-- Record audio and generate transcripts and notes for personal use
+- Record audio, or import audio recordings you have the right to use, and generate transcripts and notes for personal use
 - Play back, review, rename and delete your own recordings
 - Share notes and audio you created, using your device's share menu
 - Provide feedback and suggestions
@@ -25,14 +25,14 @@ You may NOT:
 - Modify, reverse engineer, or decompile the App
 - Use the App for commercial purposes without permission
 - Attempt to hack, manipulate, or compromise the App
-- Use the App to record or process content you do not have the right to record
+- Use the App to record, import or process content you do not have the right to record or use
 - Remove or alter any proprietary notices or labels
 - Resell or redistribute the App without written permission
 - Use the App for any unlawful, harmful, or malicious purpose
 
 ## 5. Recordings and Consent
 
-You are solely responsible for your recordings. Audio recording and consent laws vary by jurisdiction — many places require you to inform, or obtain consent from, everyone being recorded before you start. Obtain all required permissions before using the App to record others. Sanoj Technologies is not liable for misuse of the recording functionality.
+You are solely responsible for your recordings. Audio recording and consent laws vary by jurisdiction — many places require you to inform, or obtain consent from, everyone being recorded before you start. Obtain all required permissions before using the App to record others. The same applies to recordings you import: make sure you have the right to use them and that the people in them were recorded lawfully. Sanoj Technologies is not liable for misuse of the recording functionality.
 
 ## 6. AI-Generated Content
 

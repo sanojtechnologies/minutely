@@ -1,21 +1,22 @@
 # Privacy Policy for Minutely
 
-**Last Updated**: November 4, 2026
+**Last Updated**: November 19, 2026
 **Published by**: Sanoj Technologies
 
 ## Summary
 
-Minutely records meetings and writes transcripts, speaker labels and notes on your phone. Your recordings, transcripts and notes are never uploaded. We have no accounts and no servers that receive your data. The app is free and shows ads from Google AdMob. Google's ad software collects some device data to show and measure ads, as described below.
+Minutely records meetings, or takes in audio recordings you choose to import, and writes transcripts, speaker labels and notes on your phone. Your recordings, transcripts and notes are never uploaded. We have no accounts and no servers that receive your data. The app is free and shows ads from Google AdMob. Google's ad software collects some device data to show and measure ads, as described below.
 
 ## Your meetings stay on your device
 
 - Recording, transcription, speaker labelling and note writing all run on your phone, using AI models that come with the app.
 - Your audio, transcripts and notes are never sent to us, to Google's ad software or to anyone else, unless you choose to share them yourself.
 - To tell speakers apart, the app analyses the voices in a recording. This happens only on your phone.
+- If you import an audio file, the app reads only the file you pick, through your phone's file picker, and keeps its own copy on your phone. It asks for no access to your other files, and the original is not changed.
 
 ## Data stored only on your device
 
-- **Recordings**: the audio files you record
+- **Recordings**: the audio files you record, and the app's copy of any audio file you import
 - **Transcripts and notes**: transcripts, speaker labels, titles, summaries, key points and action items
 - **Names and terms**: names you give speakers, and names and terms you enter so the app can spell them correctly
 - **Meeting details**: dates, durations and playback positions
