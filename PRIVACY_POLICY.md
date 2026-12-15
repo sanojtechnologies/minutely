@@ -1,6 +1,6 @@
 # Privacy Policy for Minutely
 
-**Last Updated**: November 19, 2026
+**Last Updated**: December 15, 2026
 **Published by**: Sanoj Technologies
 
 ## Summary
@@ -60,7 +60,7 @@ The app has no analytics of its own.
 ## Permissions
 
 - **Microphone**: to record after you start a recording
-- **Notifications**: to show that a recording or background job is running, and when your notes are ready
+- **Notifications**: to show that a recording or background job is running, when your notes are ready, when a recording stops by itself (for example when storage is full) and why, and when the app needs to be opened to finish your notes
 - **Foreground services and wake lock**: to keep recording and writing notes when the screen is off or the app is in the background
 - **Internet and network state**: for ads and the features under "Other network use"; never for your recordings, transcripts or notes
 - **Advertising ID**: used by Google's ad software, as described above
