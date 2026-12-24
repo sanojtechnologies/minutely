@@ -40,52 +40,61 @@ Transcripts, speaker labels, summaries, key points and action items are generate
 
 ## 7. User Content
 
-All recordings, transcripts and notes remain your property and stay on your device: they are never transmitted to us or to any third party. The App's network activity is limited to the advertising and Google Play rating features described in our Privacy Policy, neither of which has access to your content. We claim no ownership over your content. You are responsible for maintaining your own backups: deleting a session, clearing app data, or uninstalling the App permanently removes its audio, transcripts and notes.
+All recordings, transcripts and notes remain your property and stay on your device: they are never transmitted to us or to any third party. The App's network activity is limited to the advertising, purchase and Google Play rating features described in our Privacy Policy, none of which has access to your content. We claim no ownership over your content. You are responsible for maintaining your own backups: deleting a session, clearing app data, or uninstalling the App permanently removes its audio, transcripts and notes.
 
 ## 8. Privacy
 
-Your privacy is important to us. Please review our [Privacy Policy](PRIVACY_POLICY.md), which explains how we handle your information. In short: all recording, transcription, diarization and summarisation happen entirely on your device, and your personal data never leaves your phone.
+Your privacy is important to us. Please review our [Privacy Policy](PRIVACY_POLICY.md), which explains how we handle your information. In short: all recording, transcription, diarization and summarisation happen entirely on your device, and your recordings, transcripts and notes never leave your phone unless you share them.
 
-## 9. Availability and Maintenance
+## 9. "Remove Ads" Purchase
+
+- The App is free to use and shows ads. You may pay once to remove the ads. This is not a subscription, and it adds no other features.
+- Google Play takes the payment, and its terms apply to it. Google Play shows you the price before you pay.
+- The purchase belongs to the Google Play account that made it. On another phone with the same account, the App finds it by itself, or you can tap **Restore Purchase** in Settings.
+- If your payment takes time to clear, the ads are removed once Google Play confirms it.
+- For a refund, ask Google Play within 48 hours of buying. After that, contact us and we will look at your request. If the purchase is refunded, ads return.
+- Nothing in these Terms limits the refund or consumer rights the law gives you.
+
+## 10. Availability and Maintenance
 
 - The App is provided "as is" and "as available"
 - We may update, modify, or discontinue the App at any time
 - We are not liable for any interruption, unavailability, or changes to the App
 - Updates may change or remove features; saved data is preserved where practical but not guaranteed
 
-## 10. Disclaimer of Warranties
+## 11. Disclaimer of Warranties
 
 THE APP IS PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE APP WILL BE ERROR-FREE, UNINTERRUPTED, OR SECURE, OR THAT OUTPUTS WILL BE ACCURATE.
 
-## 11. Limitation of Liability
+## 12. Limitation of Liability
 
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, SANOJ TECHNOLOGIES SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROFITS, OR GOODWILL, ARISING FROM OR RELATING TO YOUR USE OF THE APP, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. OUR TOTAL LIABILITY SHALL NOT EXCEED THE AMOUNT YOU PAID FOR THE APP (IF ANY).
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, SANOJ TECHNOLOGIES SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROFITS, OR GOODWILL, ARISING FROM OR RELATING TO YOUR USE OF THE APP, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. OUR TOTAL LIABILITY SHALL NOT EXCEED THE AMOUNT YOU PAID FOR THE APP, INCLUDING ANY PURCHASE MADE IN IT (IF ANY).
 
-## 12. Indemnification
+## 13. Indemnification
 
 You agree to indemnify and hold harmless Sanoj Technologies from any claims, damages, or expenses arising from your misuse of the App or your violation of these Terms, including claims related to recordings you made without required consent.
 
-## 13. Open Source
+## 14. Open Source
 
 The App is built with open-source software, including whisper.cpp, sherpa-onnx, ONNX Runtime, llama.cpp and SQLite, together with on-device speech, speaker and summarisation models that carry their own licenses (for example, the Apache 2.0 license for Qwen3 and the MIT license for Whisper). The models that come with the App are public open-source weights; those licenses govern your use of those components, and nothing in these Terms limits rights you have under them. The App's Open-source licences screen (About) lists each component with its license.
 
-## 14. Updates to Terms
+## 15. Updates to Terms
 
 We may revise these Terms from time to time. The latest version will always be available in the App repository. Continued use of the App after changes constitutes acceptance of the revised Terms.
 
-## 15. Governing Law
+## 16. Governing Law
 
 These Terms are governed by the laws of India, without regard to conflict-of-law principles. If any provision of these Terms is held unenforceable, the remaining provisions will continue in full force.
 
-## 16. Severability
+## 17. Severability
 
 If any provision of these Terms is found to be invalid or unenforceable, the remaining provisions will remain in full force and effect.
 
-## 17. Entire Agreement
+## 18. Entire Agreement
 
 These Terms, together with our Privacy Policy, constitute the entire agreement between you and Sanoj Technologies regarding the App.
 
-## 18. Contact Information
+## 19. Contact Information
 
 For questions about these Terms, please contact:
 - **Company**: Sanoj Technologies

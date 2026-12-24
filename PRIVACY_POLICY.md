@@ -5,7 +5,7 @@
 
 ## Summary
 
-Minutely records meetings, or takes in audio recordings you choose to import, and writes transcripts, speaker labels and notes on your phone. Your recordings, transcripts and notes are never uploaded. We have no accounts and no servers that receive your data. The app is free and shows ads from Google AdMob. Google's ad software collects some device data to show and measure ads, as described below.
+Minutely records meetings, or takes in audio recordings you choose to import, and writes transcripts, speaker labels and notes on your phone. Your recordings, transcripts and notes are never uploaded. We have no accounts and no servers that receive your data. The app is free and shows ads from Google AdMob. You can remove the ads with a one-time purchase through Google Play. Google's ad software collects some device data to show and measure ads, as described below.
 
 ## Your meetings stay on your device
 
@@ -21,6 +21,7 @@ Minutely records meetings, or takes in audio recordings you choose to import, an
 - **Names and terms**: names you give speakers, and names and terms you enter so the app can spell them correctly
 - **Meeting details**: dates, durations and playback positions
 - **Ad history**: when an ad was last shown for each recording, used only to limit how often ads appear
+- **Purchase status**: whether you have bought "Remove Ads", so the app remembers it when you are offline
 - **Preferences**: your notes style and other settings
 
 Minutely turns off Android auto backup and device-to-device transfer for its data, so the system doesn't copy these to cloud backup or to a new phone.
@@ -44,11 +45,22 @@ To show ads, measure them and prevent fraud, Google's Mobile Ads SDK collects an
 
 This data is encrypted in transit. Google processes it under its own privacy policy: https://policies.google.com/privacy. How Google uses data from apps that use its services: https://policies.google.com/technologies/partner-sites
 
-Ads need an internet connection. Recording, transcription and note writing never do.
+Ads and purchases need an internet connection. Recording, transcription and note writing never do.
 
-**Consent**: in the European Economic Area and the UK, the app shows Google's consent form before any ad is requested. Where this applies, you can change your choice at any time with **Ad Privacy Settings** under Settings → About Minutely.
+**Consent**: in the European Economic Area and the UK, the app shows Google's consent form before any ad is requested. Where this applies, and unless you have removed the ads, you can change your choice at any time with **Ad Privacy Settings** under Settings → About Minutely.
 
 **Your choices**: you can reset or delete your advertising ID, or opt out of personalised ads, in your phone's settings (Settings → Google → Ads, or Settings → Privacy → Ads, depending on your phone).
+
+## Buying "Remove Ads" (Google Play)
+
+You can pay once to remove the ads. Google Play takes the payment and handles your payment details under Google's privacy policy, linked above. We never see your card or bank details.
+
+- **What the app checks**: the app asks Google Play for the price and whether your Google Play account has bought "Remove Ads". It keeps only the answer, on your phone.
+- **What we can see**: Google Play gives us a record of each order, for example the order number, date, amount, phone model and country, and in some cases the state, city or postcode. We use these records only for support, refunds, accounting and tax.
+- **What Google's billing software may send**: it may send Google technical information, such as how it is used and any errors. This can happen whether or not you buy.
+- **After you buy**: the app stops showing ads. From the next time it starts, it no longer starts Google's ad software or asks for ads, unless the purchase is refunded or no longer found on your Google Play account.
+
+Your recordings, transcripts and notes are never part of a purchase.
 
 ## Other network use
 
@@ -62,14 +74,15 @@ The app has no analytics of its own.
 - **Microphone**: to record after you start a recording
 - **Notifications**: to show that a recording or background job is running, when your notes are ready, when a recording stops by itself (for example when storage is full) and why, and when the app needs to be opened to finish your notes
 - **Foreground services and wake lock**: to keep recording and writing notes when the screen is off or the app is in the background
-- **Internet and network state**: for ads and the features under "Other network use"; never for your recordings, transcripts or notes
+- **Google Play billing**: to offer the "Remove Ads" purchase
+- **Internet and network state**: for ads, purchases and the features under "Other network use"; never for your recordings, transcripts or notes
 - **Advertising ID**: used by Google's ad software, as described above
 
 ## Keeping and deleting your data
 
 Your data stays on your phone until you delete a meeting in the app, clear the app's data or uninstall the app.
 
-We hold no personal data about you on any server, so there is nothing for us to access, correct or delete. For data processed by Google for advertising, see Google's privacy policy and controls.
+We have no server that holds data about you. If you buy "Remove Ads", Google Play keeps the order record described above; contact us if you have a question about it. For data processed by Google for advertising and payments, see Google's privacy policy and controls.
 
 ## Security
 
@@ -81,7 +94,7 @@ The app is not directed at children under 13, and we do not knowingly collect pe
 
 ## GDPR and CCPA
 
-For users in the EU/UK (GDPR) and California (CCPA): we do not sell personal information. Advertising data is processed by Google as described above. In the EEA and UK, personalised advertising relies on your consent, which you can withdraw as described above.
+For users in the EU/UK (GDPR) and California (CCPA): we do not sell personal information. Advertising and purchase data is processed by Google as described above. In the EEA and UK, personalised advertising relies on your consent, which you can withdraw as described above.
 
 ## Changes
 
