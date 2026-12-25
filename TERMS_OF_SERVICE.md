@@ -1,6 +1,6 @@
 # Terms of Service for Minutely
 
-**Last Updated**: November 19, 2026  
+**Last Updated**: December 25, 2026  
 **Published by**: Sanoj Technologies
 
 ## 1. Acceptance of Terms

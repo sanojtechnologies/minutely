@@ -1,6 +1,6 @@
 # Privacy Policy for Minutely
 
-**Last Updated**: December 15, 2026
+**Last Updated**: December 25, 2026
 **Published by**: Sanoj Technologies
 
 ## Summary
